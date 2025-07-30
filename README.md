@@ -6,6 +6,8 @@
 
 A Model Context Protocol (MCP) server for converting Markdown content to interactive mindmaps.
 
+[![MCPHub.com Badge](https://mcphub.com/api/mcp-servers/yuchenssr/mindmap-mcp-server/badge)](https://mcphub.com/mcp-servers/yuchenssr/mindmap-mcp-server)
+
 
 
 ## Installation
