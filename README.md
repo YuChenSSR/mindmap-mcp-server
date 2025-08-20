@@ -1,5 +1,6 @@
 # Mindmap MCP Server
 
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/YuChenSSR/mindmap-mcp-server)](https://archestra.ai/mcp-catalog/yuchenssr__mindmap-mcp-server)
 <p align="center">
   <img src="https://raw.githubusercontent.com/YuChenSSR/pics/master/imgs/2025-03-21/JMi7Mn89Hw5ikd9z.jpeg" alt="mindmap_mcp" width="50%">
 </p>
