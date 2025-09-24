@@ -44,7 +44,7 @@ async def _stream_output(stream, ctx: Context, prefix=""):
             break
         await ctx.info(f"{prefix}{line.decode().strip()}")
 
-async def run_mindmap(input_file: str, output_file: str = None, ctx: Context = None) -> str:
+async def run_mindmap(input_file: str, output_file: str = None, ctx: Context) -> str:
     """Run markmap-cli on the input file and return the path to the output file."""
 
 
