@@ -44,7 +44,7 @@ async def _stream_output(stream, ctx: Context, prefix=""):
             break
         await ctx.info(f"{prefix}{line.decode().strip()}")
 
-async def run_mindmap(input_file: str, output_file: str = None, ctx: Context) -> str:
+async def run_mindmap(input_file: str, ctx: Context, output_file: str = None) -> str:
     """Run markmap-cli on the input file and return the path to the output file."""
 
 
@@ -88,10 +88,7 @@ async def run_mindmap(input_file: str, output_file: str = None, ctx: Context) ->
 
         return output_file
     except FileNotFoundError:
-        if args.markmap_path:
-            raise RuntimeError(f"Failed to run markmap-cli: The specified path was not found: {args.markmap_path}")
-        else:
-            raise RuntimeError("Failed to run markmap-cli: 'npx' command not found. Please ensure Node.js and npm are installed and in your PATH, or specify the path to markmap-cli using --markmap-path.")
+        raise RuntimeError("Failed to run markmap-cli: 'npx' command not found. Please ensure Node.js and npm are installed and in your PATH, or specify the path to markmap-cli using --markmap-path.")
     except Exception as e:
         raise RuntimeError(f"Failed to run markmap-cli: {str(e)}")
 
